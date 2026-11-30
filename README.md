@@ -1,92 +1,81 @@
-USA Airport Operations & Delay Analysis Dashboard
-          // Project Overview
+# USA Airport Operations & Flight Delay Analysis
 
-This project is a multi-page Power BI dashboard analysing over 36,000 U.S. flight records to uncover operational performance insights related to:
-Flight cancellations
-Departure & arrival delays
-Distance vs delay behaviour
-Monthly & weekday patterns
-Origin & destination performance
-The goal of this project was to transform raw flight data into clear, interactive, and insight-driven dashboards suitable for operational and executive decision-making.
+**Power BI | DAX | Power Query | Excel | Operational Analytics**
 
-          Tools & Technologies Used
-Power BI (Data Modelling & Visualisation)
-DAX (Measures & KPIs)
-Power Query (Data Cleaning & Transformation)
-Excel (Initial Data Handling)
-SQL Concepts (Data structuring logic)
+A three-page interactive Power BI portfolio project examining flight delays, cancellations, route performance and time patterns across a U.S. flight dataset.
 
-        // Data Cleaning & Preparation
-Key data preparation steps included:
-Converting date/time columns to the proper datetime format
-Creating calculated delay fields (Departure & Arrival Delay in minutes)
-Handling missing Origin values (categorised as “Unknown” to preserve data integrity)
-Creating custom columns for:
-Month Name
-Day Name
-Year
-Building DAX measures for KPIs such as:
-Total Flights
-Cancelled Flights
-Completed Flights
-Average Departure Delay
-Average Arrival Delay
-% Flights Delayed
+## Dashboard preview
 
-       // Dashboard Structure
-       Executive Overview Page
-Designed for high-level performance review:
-Total Flights KPI
-Cancelled Flights KPI
-Monthly Flight Trends
-Cancellations by Weekday
-Interactive filters (Month, Year, Origin, Destination)
+![Airport operations executive overview](OverView.jpg)
 
-       / Delay & Time Analysis Page
-Focused on delay behaviour analysis:
-Avg Departure Delay by Distance (Scatter Plot with Trend Line)
-Avg Arrival Delay by Distance
-Geographic Map of Origin & Destination Performance
-Delayed Flights Count
-% Flights Delayed KPI
-Insight: No strong linear correlation was observed between flight distance and delay magnitude.
-     
-      /Detailed Flight Analysis Page
-Designed for deeper operational inspection:
-Detailed flight-level table
-Monthly Delay Trend Line (Arrival vs Departure)
-Top 10 Destinations by Cancellations
-Drill-through analysis capability
+## Reported key metrics
 
-          // Key Insights
-36K+ flights analyzed
-453 total cancellations
-24% of flights experienced measurable delay
-Certain destinations show significantly higher cancellation frequency
-Delay patterns fluctuate seasonally
-Distance alone does not strongly predict delay
+| Metric | Project result |
+| --- | ---: |
+| Flight records analysed | 36,000+ |
+| Cancelled flights | 453 |
+| Flights with measurable delay | 24% |
 
-        // Business Value
-This dashboard demonstrates how operational data can be transformed into actionable insights for:
-Airline performance monitoring
-Airport operational planning
-Route risk assessment
-Delay reduction strategies
-Executive reporting
+The metrics above are reported in the original project documentation. Consult the Power BI report for the underlying measures and filters.
 
-        //Repository Contents
-README.md – Project Documentation
-screenshots – Dashboard preview images
-Sample dataset structure (if applicable)
+## Business objective
 
-        // About Me
+Support operational teams in identifying cancellation patterns, monitoring departure and arrival delays, and prioritising further investigation of routes and time periods.
 
-I am a Data Analyst specialising in:
-Excel automation
-SQL data querying
-Power BI dashboard development
-Business performance analytics
-Currently open to freelance projects and remote opportunities.
+## Data preparation and modelling
 
-Connect with me on LinkedIn
-Available on Upwork
+- Standardised date/time columns and calculated departure and arrival delay in minutes.
+- Preserved missing origin values using an Unknown category.
+- Added month, weekday and year fields for time-based reporting.
+- Developed DAX measures for total, cancelled, completed and delayed flights and average delay.
+
+## Report pages
+
+### 1. Executive overview
+
+Flight volume, cancellations, monthly trends, weekday patterns and interactive filters for month, year, origin and destination.
+
+### 2. Delays and time analysis
+
+Average delay versus distance, geographic performance and delay KPIs.
+
+![Delay and time analysis](Delays%20%26%20Time%20Analysis.jpg)
+
+### 3. Detailed flight analysis
+
+Flight-level details, monthly arrival and departure delay trends, and destinations ranked by cancellation count.
+
+![Detailed flight analysis](Detailed%20Anlysis.jpg)
+
+## Key findings and recommendations
+
+- The documented analysis found seasonal variation in delays; compare high-delay periods with normal operating patterns.
+- Some destinations have higher cancellation counts; assess cancellation rates as well as counts to account for differences in flight volume.
+- The project did not observe a strong linear relationship between distance and delay; investigate other operational factors rather than relying on distance alone.
+
+## Project files
+
+| File | Description |
+| --- | --- |
+| [Airport Analysis.pbix](Airport%20Analysis.pbix) | Interactive Power BI report |
+| [Executive overview](OverView.jpg) | Dashboard screenshot |
+| [Delays and time analysis](Delays%20%26%20Time%20Analysis.jpg) | Dashboard screenshot |
+| [Detailed flight analysis](Detailed%20Anlysis.jpg) | Dashboard screenshot |
+| [Cleaned data](Cleaned%20Data.jpg) | Data preparation screenshot |
+| [Cleaned data 2](Cleaned%20Data%202.jpg) | Additional data preparation screenshot |
+
+## How to explore
+
+Open the screenshots for a quick overview. Download the PBIX file and open it in Power BI Desktop to inspect report pages, measures and filters. Refresh may require the original data source.
+
+## Limitations
+
+- A standalone source dataset and its provenance are not documented in the repository root.
+- The exact date range and definition of a delayed flight should be confirmed in the report before comparing results with external statistics.
+- These are descriptive findings, not causal conclusions or real-world operational improvements.
+
+## Author
+
+**Jerry Patrick — Data Analyst**
+
+[GitHub portfolio](https://github.com/Nze-Jerry) · Excel · MySQL · Power BI
