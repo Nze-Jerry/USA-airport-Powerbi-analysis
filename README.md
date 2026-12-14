@@ -2,7 +2,9 @@
 
 **Power BI | DAX | Power Query | Excel | Operational Analytics**
 
-A three-page interactive Power BI portfolio project examining flight delays, cancellations, route performance and time patterns across a U.S. flight dataset.
+Which routes and times deserve a closer look for delays? I used Power BI to examine more than 36,000 flight records, including 453 cancellations.
+
+[Power BI report](Airport%20Analysis.pbix) · [Delay analysis](Delays%20%26%20Time%20Analysis.jpg)
 
 ## Dashboard preview
 
